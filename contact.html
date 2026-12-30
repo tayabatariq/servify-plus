@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a free review | Servify Plus</title>
+  <meta name="description" content="Tell Servify Plus about your business and ask for a free review of your website, Google listing and social pages.">
+  <!-- Draft: remove this line when the site is ready to launch -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#180d28">
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Figtree:wght@400..700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="inner">
+  <a href="#main" class="btn btn-main fixed top-3 left-3 z-[60] -translate-y-24 focus:translate-y-0">Skip to content</a>
+
+  <header data-header data-solid="false" class="group/header fixed inset-x-0 top-0 z-50 text-white transition-colors duration-300 data-[solid=true]:bg-white data-[solid=true]:text-black">
+    <div class="wrap flex h-[72px] items-center justify-between gap-6">
+      <a href="index.html" class="shrink-0" aria-label="Servify Plus home">
+        <img src="assets/images/logo-light.png" width="640" height="184" alt="" class="h-10 w-auto group-data-[solid=true]/header:hidden md:h-11">
+        <img src="assets/images/logo-dark.png" width="640" height="184" alt="" class="hidden h-10 w-auto group-data-[solid=true]/header:block md:h-11">
+      </a>
+      <button type="button" data-menu-open aria-haspopup="dialog" class="flex min-h-12 items-center gap-3 rounded-full bg-white pr-5 pl-6 font-semibold text-black transition-colors duration-200 group-data-[solid=true]/header:bg-ink group-data-[solid=true]/header:text-white">
+        Menu
+        <span aria-hidden="true" class="grid w-5 gap-1.5"><i class="h-0.5 bg-current"></i><i class="h-0.5 bg-current"></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU: slides in from the right -->
+  <dialog id="menu" data-menu aria-label="Menu" class="menu">
+    <div class="flex min-h-full flex-col px-6 pb-8 md:px-12 md:pb-12">
+      <div class="flex h-[72px] shrink-0 items-center justify-between md:h-24">
+        <img src="assets/images/logo-dark.png" width="640" height="184" alt="Servify Plus" class="h-10 w-auto">
+        <button type="button" data-menu-close class="min-h-12 rounded-full bg-ink px-6 font-semibold text-white transition-colors hover:bg-indigo">Close</button>
+      </div>
+      <nav aria-label="Main" class="my-auto py-4">
+        <ul class="menu-list">
+          <li><a href="index.html" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">Home</a></li>
+          <li><a href="services/web-development.html" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">Web development</a></li>
+          <li><a href="services/google-business-profile.html" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">Google Business Profile</a></li>
+          <li><a href="services/social-media-management.html" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">Social media</a></li>
+          <li><a href="index.html#how" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">How it works</a></li>
+          <li><a href="packages.html" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">Packages</a></li>
+          <li><a href="contact.html" aria-current="page" class="block border-b border-ink/15 py-3 font-display text-2xl font-semibold tracking-tight transition-colors hover:text-indigo aria-[current=page]:text-indigo md:text-[1.75rem]">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
+        <a href="contact.html" class="btn btn-main">Request a free review</a>
+        <a data-contact="phone" hidden class="font-semibold underline underline-offset-4">Call us</a>
+        <a data-contact="whatsapp" hidden class="font-semibold underline underline-offset-4">WhatsApp</a>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap grid gap-12 md:grid-cols-[1fr_1.1fr] md:gap-16">
+        <div class="md:sticky md:top-36 md:self-start">
+        <h1 class="page-title max-w-[17ch]">Tell us about your business</h1>
+        <p data-intro class="mt-6 max-w-[44ch] text-lg leading-relaxed text-pretty text-white/90 md:text-xl">Send a few details and we will look at your website, Google listing and social pages.</p>
+          <div data-intro class="mt-8 flex flex-wrap gap-3">
+            <a data-contact="phone" hidden class="btn btn-line">Call us</a>
+            <a data-contact="whatsapp" hidden class="btn btn-line">Message on WhatsApp</a>
+          </div>
+        </div>
+        <div data-rise class="relative z-10 rounded-xl bg-white p-6 text-black shadow-xl shadow-black/30 md:p-10">
+          <form data-enquiry class="grid gap-5">
+            <fieldset>
+              <legend class="font-semibold">Which package are you interested in?</legend>
+              <div data-choices class="mt-2 grid gap-2 sm:grid-cols-2"></div>
+            </fieldset>
+            <label class="block font-semibold">Business name<input class="field font-normal" type="text" name="Business name" autocomplete="organization" required></label>
+            <label class="block font-semibold">Your name<input class="field font-normal" type="text" name="Name" autocomplete="name" required></label>
+            <div class="grid gap-5 sm:grid-cols-2">
+            <label class="block font-semibold">Email<input class="field font-normal" type="email" name="Email" autocomplete="email" required></label>
+            <label class="block font-semibold">Phone <span class="font-normal text-black/70">(optional)</span><input class="field font-normal" type="tel" name="Phone" autocomplete="tel"></label>
+            </div>
+            <label class="block font-semibold">What would you like help with? <span class="font-normal text-black/70">(optional)</span><textarea class="field font-normal" name="Message" rows="3"></textarea></label>
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
+            <button type="submit" class="btn btn-main disabled:opacity-60">Send enquiry</button>
+            <p data-status role="alert" class="font-semibold empty:hidden"></p>
+            <p class="text-black/75">We use these details to reply to your enquiry.</p>
+          </form>
+          <div data-done hidden>
+            <h2 tabindex="-1" class="text-3xl font-semibold tracking-tight outline-none">Thank you, we have your enquiry</h2>
+            <p class="mt-4 text-lg leading-relaxed">Package: <strong data-done-package></strong></p>
+            <p class="mt-1 text-lg leading-relaxed">We will reply to <strong data-done-email class="break-words"></strong>.</p>
+            <a href="index.html" class="btn mt-7 bg-ink text-white hover:bg-indigo">Back to home</a>
+          </div>
+        </div>
+      </div>
+      <svg class="curve" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 100 Q50 -100 100 100 Z"/></svg>
+    </section>
+
+    <section data-after-hero class="py-24 md:py-40">
+      <div class="wrap grid gap-10 md:grid-cols-[1fr_1.3fr] md:gap-16">
+        <h2 class="display max-w-[14ch] self-start md:sticky md:top-32">What happens next</h2>
+        <ul data-rows class="border-b border-ink/20">
+          <li class="border-t border-ink/20 py-7 md:py-9">
+            <h3 class="text-xl font-semibold tracking-tight md:text-2xl">We read your enquiry</h3>
+            <p class="mt-2 max-w-[52ch] text-lg leading-relaxed text-black/80">A person on our team looks at what you sent and the package you picked.</p>
+          </li>
+          <li class="border-t border-ink/20 py-7 md:py-9">
+            <h3 class="text-xl font-semibold tracking-tight md:text-2xl">We look at what customers see</h3>
+            <p class="mt-2 max-w-[52ch] text-lg leading-relaxed text-black/80">We check your website, Google listing and social pages the way a local customer would.</p>
+          </li>
+          <li class="border-t border-ink/20 py-7 md:py-9">
+            <h3 class="text-xl font-semibold tracking-tight md:text-2xl">We tell you what to fix first</h3>
+            <p class="mt-2 max-w-[52ch] text-lg leading-relaxed text-black/80">You get clear next steps, and you decide whether to go ahead.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section data-closing class="relative bg-night py-28 text-center text-white md:py-44">
+      <svg class="curve curve-top" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#180d28" d="M0 100 Q50 -100 100 100 Z"/></svg>
+      <div class="wrap">
+        <h2 class="display mx-auto max-w-[20ch]">Want to look around first?</h2>
+        <p class="mx-auto mt-6 max-w-[44ch] text-lg leading-relaxed text-balance text-white/85">See the three monthly packages, or read how each service works.</p>
+        <div class="mt-9 flex flex-wrap justify-center gap-3"><a href="packages.html" class="btn btn-main">Compare packages</a><a href="index.html#services" class="btn btn-line">See our services</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-night pb-10 text-white">
+    <div class="wrap">
+      <div class="flex flex-col gap-8 border-t border-white/25 pt-10 md:flex-row md:items-center md:justify-between">
+        <img src="assets/images/logo-light.png" width="640" height="184" alt="Servify Plus" class="h-10 w-auto self-start">
+        <nav aria-label="Footer" class="flex flex-wrap gap-x-8 gap-y-3">
+          <a href="index.html" class="underline-offset-4 hover:underline">Home</a>
+          <a href="services/web-development.html" class="underline-offset-4 hover:underline">Web development</a>
+          <a href="services/google-business-profile.html" class="underline-offset-4 hover:underline">Google Business Profile</a>
+          <a href="services/social-media-management.html" class="underline-offset-4 hover:underline">Social media</a>
+          <a href="index.html#how" class="underline-offset-4 hover:underline">How it works</a>
+          <a href="packages.html" class="underline-offset-4 hover:underline">Packages</a>
+          <a href="contact.html" class="underline-offset-4 hover:underline">Contact</a>
+          <a data-contact="email" hidden class="underline-offset-4 hover:underline">Email us</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+</body>
+</html>
